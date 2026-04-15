@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamerHub | Elite PS5 Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars-bg"></div>
+    <div class="glow-orb"></div>
+
+    <div class="dashboard-panel">
+        
+        <header>
+            <div class="logo">
+                <span class="ps-icon">🎮</span> PS5 <span class="accent">// GAMERHUB</span>
+            </div>
+            <nav>
+                <a href="#ai-section">Neural Link</a>
+                <a href="#team">Squad</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <div class="status-bar">SYSTEM STATUS: OPTIMAL</div>
+                <h1 class="glitch" data-text="EVOLVE">INVOLMENT</h1>
+                <p>Experience the next generation of gaming. This isn't just a console; it's a gateway to new worlds.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="window.open('https://www.playstation.com','_blank')">ENTER ECOSYSTEM</button>
+                    <button class="btn-outline" onclick="location.href='#team'">VIEW SQUAD</button>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&q=80&w=600" alt="PS5" class="main-img">
+                <img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&q=80&w=300" alt="DualSense" class="floating-controller">
+            </div>
+        </section>
+
+        <section id="ai-section" class="glass-box ai-container">
+            <div class="ai-header">
+                <div class="pulse"></div>
+                <h2>AI_CORE v2.0</h2>
+            </div>
+            <div class="chat-display">
+                <p id="ai-response">> System online. Input command to begin...</p>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="ai-input" placeholder="Try 'status' or 'hello'...">
+                <button onclick="runAI()">EXECUTE</button>
+            </div>
+        </section>
+
+        <section id="team" class="squad-grid">
+            <div class="squad-card">
+                <div class="avatar">👤</div>
+                <h3>Capt_Alpha</h3>
+                <span>RECON</span>
+            </div>
+            <div class="squad-card">
+                <div class="avatar">👤</div>
+                <h3>Neon_Ghost</h3>
+                <span>STEALTH</span>
+            </div>
+        </section>
+
+        <footer id="contact">
+            <div class="footer-glass">
+                <div class="contact-links">
+                    <p>📧 tiyasondo11@email.com</p>
+                    <button class="social-btn" onclick="window.open('https://www.facebook.com/profile.php?id=61575481164648','_blank')">
+                        FACEBOOK PROFILE
+                    </button>
+                </div>
+                <p class="copyright">© 2026 BY MEEE// ALL RIGHTS RESERVED</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        function runAI() {
+            const input = document.getElementById('ai-input');
+            const output = document.getElementById('ai-response');
+            const cmd = input.value.toLowerCase();
+
+            if(cmd.includes('hello')) {
+                output.innerText = "> Connection secure. Welcome back, Commander.";
+            } else if(cmd.includes('status')) {
+                output.innerText = "> Latency: 1ms. SSD: 100% Health. PSN: Connected.";
+            } else {
+                output.innerText = "> Command processed. Visualizing data...";
+            }
+            input.value = '';
+        }
+    </script>
+</body>
+</html>
